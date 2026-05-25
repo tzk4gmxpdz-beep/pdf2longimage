@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+pages/
+*.png
+*.jpg
+.DS_Store
